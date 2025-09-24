@@ -15,7 +15,8 @@ Design a one-page website for a pet adoption center that includes:
 
 ## Preview
 ### Desktop
-![Desktop Preview](assets/preview-desktop.png)
+![Desktop Preview]([assets/preview-desktop.png](https://www.figma.com/design/xWELYdLJnL1lX4gJcMkj4l/Pet-Adoption-Homepage?node-id=0-1&t=voD4EKvfclpNvZbj-1
+))
 
 ## 🔗 Link to Design 
 https://www.figma.com/design/xWELYdLJnL1lX4gJcMkj4l/Pet-Adoption-Homepage?node-id=0-1&t=voD4EKvfclpNvZbj-1
